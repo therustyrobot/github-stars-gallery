@@ -6333,5 +6333,35 @@
     "category": "Self-Hosting & Homelab",
     "subcategory": "Media & Arr Stack",
     "slug": "self-hosting-homelab"
+  },
+  "AltanS/collie": {
+    "category": "AI & ML",
+    "subcategory": "Coding Agents & IDEs",
+    "slug": "ai-ml"
+  },
+  "collabora/aavaaz": {
+    "category": "AI & ML",
+    "subcategory": "Generalist Agents",
+    "slug": "ai-ml"
+  },
+  "x-rous/actual-bench": {
+    "category": "Data & Analytics",
+    "subcategory": "Data & Analytics",
+    "slug": "data-analytics"
+  },
+  "ardazeytin/samsung-tizen-tv-debloat": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "humblemuzzu/dumbtv": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "Gathin23/cleanyourtv": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
   }
 }
