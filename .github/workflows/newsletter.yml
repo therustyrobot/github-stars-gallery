@@ -1,0 +1,54 @@
+name: Weekly Newsletter
+
+on:
+  # Enable this once newsletter/style/*.md are filled in. Until then scripts/newsletter.py
+  # refuses to run, so a scheduled run would only fail.
+  # schedule:
+  #   - cron: '0 9 * * 4'   # Thursdays 09:00 UTC, after the daily 06:00 gallery run
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Build the issue for the week containing this date (YYYY-MM-DD). Blank = today.'
+        required: false
+        default: ''
+      force:
+        description: 'Rebuild even if that issue already exists'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newsletter
+  cancel-in-progress: false
+
+jobs:
+  newsletter:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Build newsletter
+        env:
+          GITHUB_TOKEN: ${{ secrets.STARS_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NEWSLETTER_DATE: ${{ inputs.date }}
+          NEWSLETTER_FORCE: ${{ inputs.force }}
+        run: python3 scripts/newsletter.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/newsletter newsletter/issues
+          git diff --staged --quiet && echo "No changes to commit" && exit 0
+          git commit -m "chore: weekly newsletter [skip ci]"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
