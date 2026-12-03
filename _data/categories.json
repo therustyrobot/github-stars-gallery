@@ -1254,11 +1254,6 @@
     "subcategory": "Dashboards & Homepages",
     "slug": "self-hosting-homelab"
   },
-  "vectorize-io/hindsight": {
-    "category": "AI & ML",
-    "subcategory": "Generalist Agents",
-    "slug": "ai-ml"
-  },
   "accomplish-ai/coworker": {
     "category": "AI & ML",
     "subcategory": "Generalist Agents",
@@ -3103,11 +3098,6 @@
     "category": "Other",
     "subcategory": "Other",
     "slug": "other"
-  },
-  "nixopus/nixopus": {
-    "category": "DevOps & Infra",
-    "subcategory": "DevOps & Infra",
-    "slug": "devops-infra"
   },
   "magnitudedev/browser-agent": {
     "category": "AI & ML",
@@ -6363,5 +6353,105 @@
     "category": "Media & Entertainment",
     "subcategory": "Media & Entertainment",
     "slug": "media-entertainment"
+  },
+  "mayswind/ezbookkeeping": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
+  },
+  "Incipiens/Sony-Camera-ESP32-Bluetooth-Control": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "dgreif/ring": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "daijro/camoufox": {
+    "category": "Security",
+    "subcategory": "Security",
+    "slug": "security"
+  },
+  "zhouxiaoka/autoclip": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "XiaoYouChR/Ghost-Downloader-3": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "toeverything/AFFiNE": {
+    "category": "Productivity & Notes",
+    "subcategory": "Productivity & Notes",
+    "slug": "productivity-notes"
+  },
+  "Tracer-Cloud/opensre": {
+    "category": "DevOps & Infra",
+    "subcategory": "DevOps & Infra",
+    "slug": "devops-infra"
+  },
+  "google-labs-code/stitch-skills": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "anomalyco/opencode-rune": {
+    "category": "AI & ML",
+    "subcategory": "Coding Agents & IDEs",
+    "slug": "ai-ml"
+  },
+  "anomalyco/hex": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "anomalyco/nightmail": {
+    "category": "Productivity & Notes",
+    "subcategory": "Productivity & Notes",
+    "slug": "productivity-notes"
+  },
+  "memovai/mimiclaw": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "Aenvo/MuseLink": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Networking & Remote Access",
+    "slug": "self-hosting-homelab"
+  },
+  "andrew-babo/muse4ai": {
+    "category": "AI & ML",
+    "subcategory": "MCP Servers & Tools",
+    "slug": "ai-ml"
+  },
+  "wilbowes/EchoMuse": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
+  },
+  "www222fff/muse2api": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "facebookincubator/muse-gadget-sdk": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "czg86389-hub/muse2api": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "hindsightai/hindsight": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
   }
 }
