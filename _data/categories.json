@@ -124,11 +124,6 @@
     "subcategory": "Tools & Utilities",
     "slug": "self-hosting-homelab"
   },
-  "netresearch/docker-development-skill": {
-    "category": "AI & ML",
-    "subcategory": "Agent Frameworks & Harnesses",
-    "slug": "ai-ml"
-  },
   "cockpit-project/cockpit": {
     "category": "DevOps & Infra",
     "subcategory": "DevOps & Infra",
@@ -6453,5 +6448,20 @@
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
     "slug": "ai-ml"
+  },
+  "fxgl/steamac": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
+  },
+  "oliverbravery/PrintGuard": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Monitoring & Alerts",
+    "slug": "self-hosting-homelab"
+  },
+  "lufox-digital/docker-development-skill": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Automation & Scraping",
+    "slug": "dev-tools-cli"
   }
 }
