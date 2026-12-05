@@ -6463,5 +6463,25 @@
     "category": "Dev Tools & CLI",
     "subcategory": "Automation & Scraping",
     "slug": "dev-tools-cli"
+  },
+  "yanos626/tofu_dactyl": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
+  },
+  "shapely/shapely": {
+    "category": "Data & Analytics",
+    "subcategory": "Data & Analytics",
+    "slug": "data-analytics"
+  },
+  "solidjs/solid": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "thesysdev/openui": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
   }
 }
