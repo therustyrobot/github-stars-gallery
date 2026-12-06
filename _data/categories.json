@@ -4894,11 +4894,6 @@
     "subcategory": "Mobile & Desktop",
     "slug": "mobile-desktop"
   },
-  "ever-co/ever-gauzy": {
-    "category": "Productivity & Notes",
-    "subcategory": "Productivity & Notes",
-    "slug": "productivity-notes"
-  },
   "alibaba/open-code-review": {
     "category": "Dev Tools & CLI",
     "subcategory": "Other Dev Tools",
@@ -5859,11 +5854,6 @@
     "subcategory": "Mobile & Desktop",
     "slug": "mobile-desktop"
   },
-  "ever-co/ever-works": {
-    "category": "AI & ML",
-    "subcategory": "Agent Frameworks & Harnesses",
-    "slug": "ai-ml"
-  },
   "tryatlas/atlas": {
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
@@ -6135,11 +6125,6 @@
     "slug": "self-hosting-homelab"
   },
   "Lasikiewicz/plekt": {
-    "category": "Self-Hosting & Homelab",
-    "subcategory": "Media & Arr Stack",
-    "slug": "self-hosting-homelab"
-  },
-  "BlizzHacker/romarr": {
     "category": "Self-Hosting & Homelab",
     "subcategory": "Media & Arr Stack",
     "slug": "self-hosting-homelab"
@@ -6483,5 +6468,25 @@
     "category": "Web & Frontend",
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "category": "Security",
+    "subcategory": "Security",
+    "slug": "security"
+  },
+  "xingkongliang/skills-manager": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "ever-co/works": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "ever-co/gauzy": {
+    "category": "Productivity & Notes",
+    "subcategory": "Productivity & Notes",
+    "slug": "productivity-notes"
   }
 }
