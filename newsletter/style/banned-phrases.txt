@@ -1,0 +1,22 @@
+# One word or phrase per line. Blank lines and lines starting with # are ignored.
+# Matching is case-insensitive and whole-word. Text inside quotation marks is exempt, so the
+# model can still quote a project's own marketing language.
+#
+# A hit makes the model redo that blurb once. A second hit fails the run and nothing is
+# published, so keep this to things you never want to see, not things you'd rather see less of.
+# Punctuation works too: a line containing just an em dash bans em dashes.
+game-changer
+game changer
+revolutionary
+seamless
+seamlessly
+cutting-edge
+unleash
+supercharge
+delve
+tapestry
+testament to
+dive into
+in today's
+it's worth noting
+whether you're
