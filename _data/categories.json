@@ -4704,11 +4704,6 @@
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
   },
-  "debpalash/VoiceStudio": {
-    "category": "AI & ML",
-    "subcategory": "AI Productivity Tools",
-    "slug": "ai-ml"
-  },
   "geosp/mcp-bible": {
     "category": "AI & ML",
     "subcategory": "MCP Servers & Tools",
@@ -6488,5 +6483,50 @@
     "category": "Productivity & Notes",
     "subcategory": "Productivity & Notes",
     "slug": "productivity-notes"
+  },
+  "tembo/voxl": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Networking & Remote Access",
+    "slug": "self-hosting-homelab"
+  },
+  "tradermonty/claude-trading-skills": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "Jakeschincariol/trader-skill": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "Greenysmac/awesome-davinci-resolve": {
+    "category": "Awesome Lists",
+    "subcategory": "Awesome Lists",
+    "slug": "awesome-lists"
+  },
+  "kylezantos/design-motion-principles": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "ant-design/ant-motion": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "theatre-js/theatre": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "LottieFiles/motion-design-skill": {
+    "category": "AI & ML",
+    "subcategory": "Generalist Agents",
+    "slug": "ai-ml"
+  },
+  "BlizzHacker/romarr": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
   }
 }
