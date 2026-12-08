@@ -6528,5 +6528,15 @@
     "category": "Self-Hosting & Homelab",
     "subcategory": "Tools & Utilities",
     "slug": "self-hosting-homelab"
+  },
+  "sarag5/groundwork": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
+  },
+  "debpalash/VoiceStudio": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
   }
 }
