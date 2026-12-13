@@ -4559,11 +4559,6 @@
     "subcategory": "Tools & Utilities",
     "slug": "self-hosting-homelab"
   },
-  "barebaric/rayforge": {
-    "category": "Self-Hosting & Homelab",
-    "subcategory": "Tools & Utilities",
-    "slug": "self-hosting-homelab"
-  },
   "tt-a1i/archify": {
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
@@ -6344,11 +6339,6 @@
     "subcategory": "Other Dev Tools",
     "slug": "dev-tools-cli"
   },
-  "daijro/camoufox": {
-    "category": "Security",
-    "subcategory": "Security",
-    "slug": "security"
-  },
   "zhouxiaoka/autoclip": {
     "category": "AI & ML",
     "subcategory": "AI Productivity Tools",
@@ -6588,5 +6578,15 @@
     "category": "ESP32 & Hardware",
     "subcategory": "ESP32 & Hardware",
     "slug": "esp32-hardware"
+  },
+  "daijro/camoucat": {
+    "category": "Web & Frontend",
+    "subcategory": "Other",
+    "slug": "web-frontend"
+  },
+  "rayforge-org/rayforge": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
   }
 }
