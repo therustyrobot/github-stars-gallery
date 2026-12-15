@@ -5684,11 +5684,6 @@
     "subcategory": "AI Productivity Tools",
     "slug": "ai-ml"
   },
-  "nightly-labs/openbot": {
-    "category": "AI & ML",
-    "subcategory": "Agent Frameworks & Harnesses",
-    "slug": "ai-ml"
-  },
   "milind-soni/OpenMausBot": {
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
@@ -6588,5 +6583,20 @@
     "category": "Self-Hosting & Homelab",
     "subcategory": "Tools & Utilities",
     "slug": "self-hosting-homelab"
+  },
+  "mridlen/EasyKeys": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "ersinkoc/phonebox": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Dashboards & Homepages",
+    "slug": "self-hosting-homelab"
+  },
+  "openbot-hub/openbot": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
   }
 }
