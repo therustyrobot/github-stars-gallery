@@ -3104,11 +3104,6 @@
     "subcategory": "Other",
     "slug": "other"
   },
-  "fortarch/bypass-paywalls-chrome-clean-magnolia1234-kiwibrowser": {
-    "category": "Other",
-    "subcategory": "Other",
-    "slug": "other"
-  },
   "nang-dev/hover-paywalls-browser-extension": {
     "category": "Other",
     "subcategory": "Other",
@@ -6643,5 +6638,60 @@
     "category": "ESP32 & Hardware",
     "subcategory": "ESP32 & Hardware",
     "slug": "esp32-hardware"
+  },
+  "grimdoomer/Xbox360PeerPressure": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
+  },
+  "css-doodle/css-doodle": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "williamngan/pts": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "mojs/mojs": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "liabru/matter-js": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "shshaw/Splitting": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "juliangarnier/anime": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "maxwellito/vivus": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "rough-stuff/rough": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "veltman/flubber": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "metafizzy/zdog": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
   }
 }
