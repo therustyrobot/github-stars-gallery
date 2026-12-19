@@ -53,6 +53,27 @@ Repo **Settings → Pages** → Source: **Deploy from a branch** → Branch: `ma
 
 After that, it re-runs automatically every day at 06:00 UTC.
 
+## Weekly newsletter (optional)
+
+Each Thursday, `scripts/newsletter.py` can publish an issue covering the repos you starred over the previous Thursday-to-Thursday window (UTC). Repos are grouped by the same categories as the gallery, with a short intro and a short blurb per repo. Issues are static pages under `docs/newsletter/`, with an archive page and an RSS feed at `docs/newsletter/feed.xml`.
+
+The blurbs are written by the same OpenRouter model that categorizes repos, so it can only work from each repo's GitHub description, topics, and README excerpt. It's told that nobody has run or tested any of them, and to say whose claim something is rather than repeating it as fact.
+
+**Setup**
+
+1. Fill in the three files in `newsletter/style/` — `humanizer.md` (writing rules), `voice-samples.md` (your own writing), `attribution.md` (how to treat unproven claims) — and delete the `<!-- TODO: REPLACE ME -->` line in each. The script refuses to run until you do. Optionally edit `banned-phrases.txt`.
+2. Run **Actions → Weekly Newsletter → Run workflow** once and read the result in `docs/newsletter/`.
+3. Uncomment the `schedule:` block in `.github/workflows/newsletter.yml`.
+
+**Behaviour worth knowing**
+
+- A week with no new stars produces no issue.
+- Re-running a week is a no-op unless you pass `force`. To backfill, run the workflow with a `date` inside the week you want.
+- If the model's output still breaks the lint rules after one retry (banned phrase, link, over-length, claimed first-hand use), the run fails and nothing is published.
+- The site URL in the feed is derived from `GITHUB_REPOSITORY`; override it with `SITE_URL`.
+
+To run it locally: `GITHUB_TOKEN=<pat> OPENROUTER_API_KEY=<key> python3 scripts/newsletter.py --date 2026-12-03`.
+
 ## Running locally
 
 ```bash

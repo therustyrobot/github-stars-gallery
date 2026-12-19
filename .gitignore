@@ -3,3 +3,5 @@ _data/repos.json
 .story/snapshots/
 .story/sessions/
 .story/status.json
+__pycache__/
+*.pyc
