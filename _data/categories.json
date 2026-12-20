@@ -3434,11 +3434,6 @@
     "subcategory": "Generalist Agents",
     "slug": "ai-ml"
   },
-  "ZSeven-W/openpencil": {
-    "category": "AI & ML",
-    "subcategory": "Generalist Agents",
-    "slug": "ai-ml"
-  },
   "Leantime/leantime": {
     "category": "Productivity & Notes",
     "subcategory": "Productivity & Notes",
@@ -6384,11 +6379,6 @@
     "subcategory": "AI Infrastructure & APIs",
     "slug": "ai-ml"
   },
-  "facebookincubator/muse-gadget-sdk": {
-    "category": "ESP32 & Hardware",
-    "subcategory": "ESP32 & Hardware",
-    "slug": "esp32-hardware"
-  },
   "czg86389-hub/muse2api": {
     "category": "AI & ML",
     "subcategory": "AI Infrastructure & APIs",
@@ -6693,5 +6683,35 @@
     "category": "Web & Frontend",
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
+  },
+  "lshaf/unigeek": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "Xinyuan-LilyGO/T-Display-CM0": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "espressif/esp-emulator": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "POWER-PILL/ASCII-Aquarium": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "meta/muse-gadget-sdk": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "ZSeven-W/op-studio": {
+    "category": "AI & ML",
+    "subcategory": "MCP Servers & Tools",
+    "slug": "ai-ml"
   }
 }
