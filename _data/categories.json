@@ -6713,5 +6713,45 @@
     "category": "AI & ML",
     "subcategory": "MCP Servers & Tools",
     "slug": "ai-ml"
+  },
+  "Leonxlnx/cinetic": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "magnitudedev/magnitude": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "Ray-lea/Argus": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "klutzbrocken/RetroMac": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "Fabryz/siemens-s62-retell-phone": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "CSS-Electronics/vehicle-can-dbc-files": {
+    "category": "Data & Analytics",
+    "subcategory": "Data & Analytics",
+    "slug": "data-analytics"
+  },
+  "LeafCutterLabs/rgb-mic": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
+  },
+  "klotzbrocken/RetroMac": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
   }
 }
