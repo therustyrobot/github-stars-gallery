@@ -6729,11 +6729,6 @@
     "subcategory": "Other Dev Tools",
     "slug": "dev-tools-cli"
   },
-  "klutzbrocken/RetroMac": {
-    "category": "Media & Entertainment",
-    "subcategory": "Media & Entertainment",
-    "slug": "media-entertainment"
-  },
   "Fabryz/siemens-s62-retell-phone": {
     "category": "AI & ML",
     "subcategory": "AI Infrastructure & APIs",
@@ -6753,5 +6748,55 @@
     "category": "Other",
     "subcategory": "Other",
     "slug": "other"
+  },
+  "MengTo/Skills": {
+    "category": "AI & ML",
+    "subcategory": "Generalist Agents",
+    "slug": "ai-ml"
+  },
+  "HuskerMinion/techo5": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
+  },
+  "HKUDS/Vibe-Trading": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "fastrepl/anarlog": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "morluto/leantoken": {
+    "category": "AI & ML",
+    "subcategory": "Coding Agents & IDEs",
+    "slug": "ai-ml"
+  },
+  "ai-for-developers/awesome-ai-coding-tools": {
+    "category": "Awesome Lists",
+    "subcategory": "Awesome Lists",
+    "slug": "awesome-lists"
+  },
+  "Human-Agent-Society/reef-client": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "Human-Agent-Society/reef": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "morluto/awesome-reverse-engineering": {
+    "category": "Awesome Lists",
+    "subcategory": "Awesome Lists",
+    "slug": "awesome-lists"
+  },
+  "srbhr/Resume-Matcher": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
   }
 }
