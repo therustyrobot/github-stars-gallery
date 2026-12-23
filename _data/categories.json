@@ -6604,11 +6604,6 @@
     "subcategory": "AI Infrastructure & APIs",
     "slug": "ai-ml"
   },
-  "lalalune/vibestack": {
-    "category": "Dev Tools & CLI",
-    "subcategory": "Other Dev Tools",
-    "slug": "dev-tools-cli"
-  },
   "code-yeongyu/oh-my-openagent": {
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
@@ -6798,5 +6793,10 @@
     "category": "AI & ML",
     "subcategory": "AI Productivity Tools",
     "slug": "ai-ml"
+  },
+  "SlopDotCash/vibestack": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Deployment & PaaS",
+    "slug": "self-hosting-homelab"
   }
 }
