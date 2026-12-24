@@ -2929,11 +2929,6 @@
     "subcategory": "Other",
     "slug": "other"
   },
-  "advplyr/audiobookshelf": {
-    "category": "Self-Hosting & Homelab",
-    "subcategory": "Media & Arr Stack",
-    "slug": "self-hosting-homelab"
-  },
   "vercel-labs/agent-browser": {
     "category": "AI & ML",
     "subcategory": "Agent Frameworks & Harnesses",
@@ -6797,6 +6792,21 @@
   "SlopDotCash/vibestack": {
     "category": "Self-Hosting & Homelab",
     "subcategory": "Deployment & PaaS",
+    "slug": "self-hosting-homelab"
+  },
+  "jblanked/awesome-pico-calc": {
+    "category": "Awesome Lists",
+    "subcategory": "Awesome Lists",
+    "slug": "awesome-lists"
+  },
+  "sai2fast/zword": {
+    "category": "Security",
+    "subcategory": "Security",
+    "slug": "security"
+  },
+  "audiobookshelf/audiobookshelf": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Media & Arr Stack",
     "slug": "self-hosting-homelab"
   }
 }
