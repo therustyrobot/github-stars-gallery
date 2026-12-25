@@ -6808,5 +6808,25 @@
     "category": "Self-Hosting & Homelab",
     "subcategory": "Media & Arr Stack",
     "slug": "self-hosting-homelab"
+  },
+  "pklaus/brother_ql": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "Utzel-Butzel/OpenGate": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Deployment & PaaS",
+    "slug": "self-hosting-homelab"
+  },
+  "binaryshrey/Dice": {
+    "category": "Mobile & Desktop",
+    "subcategory": "Mobile & Desktop",
+    "slug": "mobile-desktop"
+  },
+  "hexgrad/kokoro": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
   }
 }
