@@ -1264,11 +1264,6 @@
     "subcategory": "Other",
     "slug": "other"
   },
-  "sa6ds/flipassist": {
-    "category": "AI & ML",
-    "subcategory": "AI Productivity Tools",
-    "slug": "ai-ml"
-  },
   "TomBursch/kitchenowl": {
     "category": "Self-Hosting & Homelab",
     "subcategory": "Notes & Knowledge",
@@ -6104,11 +6099,6 @@
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
   },
-  "Hammerspoon/hammerspoon": {
-    "category": "Mobile & Desktop",
-    "subcategory": "Mobile & Desktop",
-    "slug": "mobile-desktop"
-  },
   "KizamuBeam/kizamubeam": {
     "category": "ESP32 & Hardware",
     "subcategory": "ESP32 & Hardware",
@@ -6828,5 +6818,25 @@
     "category": "AI & ML",
     "subcategory": "AI Infrastructure & APIs",
     "slug": "ai-ml"
+  },
+  "51bodila/all-uncensored-ai": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "OtterMind/Nubase": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "khoj-ai/khoj": {
+    "category": "AI & ML",
+    "subcategory": "RAG & Knowledge",
+    "slug": "ai-ml"
+  },
+  "GraphiteEditor/Graphite": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
   }
 }
