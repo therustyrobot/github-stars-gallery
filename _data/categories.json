@@ -159,11 +159,6 @@
     "subcategory": "Deployment & PaaS",
     "slug": "devops-infra"
   },
-  "DonMcD/ultimate-plex-stack": {
-    "category": "Media & Entertainment",
-    "subcategory": "Media & Arr Stack",
-    "slug": "media-entertainment"
-  },
   "cbirkenbeul/docker-homelab": {
     "category": "Self-Hosting & Homelab",
     "subcategory": "Tools & Utilities",
@@ -6838,5 +6833,10 @@
     "category": "Other",
     "subcategory": "Other",
     "slug": "other"
+  },
+  "SmokingQuack/ultimate-plex-stack": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Media & Arr Stack",
+    "slug": "self-hosting-homelab"
   }
 }
