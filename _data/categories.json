@@ -4469,11 +4469,6 @@
     "subcategory": "Agent Frameworks & Harnesses",
     "slug": "ai-ml"
   },
-  "OpenCut-app/OpenCut": {
-    "category": "Media & Entertainment",
-    "subcategory": "Media & Entertainment",
-    "slug": "media-entertainment"
-  },
   "nagisanzenin/production-grade": {
     "category": "AI & ML",
     "subcategory": "Claude Code & Skills",
@@ -4788,11 +4783,6 @@
     "category": "Dev Tools & CLI",
     "subcategory": "Documentation & Sites",
     "slug": "dev-tools-cli"
-  },
-  "mnfst/llm-gateway": {
-    "category": "AI & ML",
-    "subcategory": "AI Infrastructure & APIs",
-    "slug": "ai-ml"
   },
   "YONGHU-YUAN/cardputer-studio": {
     "category": "ESP32 & Hardware",
@@ -5664,11 +5654,6 @@
     "subcategory": "Agent Frameworks & Harnesses",
     "slug": "ai-ml"
   },
-  "JetBrains/thinkrail": {
-    "category": "AI & ML",
-    "subcategory": "Coding Agents & IDEs",
-    "slug": "ai-ml"
-  },
   "raulvazquez7/personal-finance-agent": {
     "category": "AI & ML",
     "subcategory": "AI Productivity Tools",
@@ -6514,11 +6499,6 @@
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
   },
-  "STL2CURVES-MMM/Mesh-Mix-S2C": {
-    "category": "Dev Tools & CLI",
-    "subcategory": "Other Dev Tools",
-    "slug": "dev-tools-cli"
-  },
   "ANDRETRIPOL/OpenGhost": {
     "category": "AI & ML",
     "subcategory": "Generalist Agents",
@@ -6838,5 +6818,100 @@
     "category": "Self-Hosting & Homelab",
     "subcategory": "Media & Arr Stack",
     "slug": "self-hosting-homelab"
+  },
+  "spin311/epic-free-games-claim": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "opensidecar/OpenSidecar": {
+    "category": "Mobile & Desktop",
+    "subcategory": "Mobile & Desktop",
+    "slug": "mobile-desktop"
+  },
+  "HerRei/local-upscale": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "haydn9000/sidedeck": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "wasseemnasir2k26/reelforge": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "open-pencil/open-pencil": {
+    "category": "AI & ML",
+    "subcategory": "AI Productivity Tools",
+    "slug": "ai-ml"
+  },
+  "morluto/flameox": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "morluto/generate-social-preview": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "morluto/gitcontribute": {
+    "category": "AI & ML",
+    "subcategory": "Agent Frameworks & Harnesses",
+    "slug": "ai-ml"
+  },
+  "fabkury/p3a": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "waseemnasir2k26/reelforge": {
+    "category": "Other",
+    "subcategory": "Other",
+    "slug": "other"
+  },
+  "AjayNaiduJami/ESP32-S3-Touch-LCD-4B": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "anomalyco/bloodshot": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "Vollstrecker1981/plotstudio": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Arr & Media Tools",
+    "slug": "dev-tools-cli"
+  },
+  "ossilampe/Docker": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Tools & Utilities",
+    "slug": "self-hosting-homelab"
+  },
+  "Mesh-Mix-S2C/Mesh-Mix-S2C": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "thinkrail/thinkrail": {
+    "category": "AI & ML",
+    "subcategory": "Coding Agents & IDEs",
+    "slug": "ai-ml"
+  },
+  "OpenCut-app/editor": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "mnfst/manifest": {
+    "category": "AI & ML",
+    "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
   }
 }
