@@ -5134,11 +5134,6 @@
     "subcategory": "Data & Analytics",
     "slug": "data-analytics"
   },
-  "isair/jarvis": {
-    "category": "AI & ML",
-    "subcategory": "Generalist Agents",
-    "slug": "ai-ml"
-  },
   "mvanhorn/last30days-skill": {
     "category": "AI & ML",
     "subcategory": "Claude Code & Skills",
@@ -6499,11 +6494,6 @@
     "subcategory": "Web & Frontend",
     "slug": "web-frontend"
   },
-  "ANDRETRIPOL/OpenGhost": {
-    "category": "AI & ML",
-    "subcategory": "Generalist Agents",
-    "slug": "ai-ml"
-  },
   "MehaanM/Operation-Phantom32": {
     "category": "ESP32 & Hardware",
     "subcategory": "ESP32 & Hardware",
@@ -6839,11 +6829,6 @@
     "subcategory": "ESP32 & Hardware",
     "slug": "esp32-hardware"
   },
-  "wasseemnasir2k26/reelforge": {
-    "category": "AI & ML",
-    "subcategory": "AI Productivity Tools",
-    "slug": "ai-ml"
-  },
   "open-pencil/open-pencil": {
     "category": "AI & ML",
     "subcategory": "AI Productivity Tools",
@@ -6912,6 +6897,61 @@
   "mnfst/manifest": {
     "category": "AI & ML",
     "subcategory": "AI Infrastructure & APIs",
+    "slug": "ai-ml"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "anomalyco/spaceman": {
+    "category": "Mobile & Desktop",
+    "subcategory": "Mobile & Desktop",
+    "slug": "mobile-desktop"
+  },
+  "anomalyco/bleed": {
+    "category": "Web & Frontend",
+    "subcategory": "Web & Frontend",
+    "slug": "web-frontend"
+  },
+  "anomalyco/switchblade": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "anomalyco/blood": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "anomalyco/tear": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Other Dev Tools",
+    "slug": "dev-tools-cli"
+  },
+  "Nisanth-Nimashakavi/Claude-Monitor": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "atanasyanew/media-server": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Media & Arr Stack",
+    "slug": "self-hosting-homelab"
+  },
+  "jamesrochabrun/skills": {
+    "category": "AI & ML",
+    "subcategory": "Claude Code & Skills",
+    "slug": "ai-ml"
+  },
+  "OpenGhostAgent/OpenGhost": {
+    "category": "AI & ML",
+    "subcategory": "Generalist Agents",
+    "slug": "ai-ml"
+  },
+  "ilyssa-software/jarvis": {
+    "category": "AI & ML",
+    "subcategory": "Generalist Agents",
     "slug": "ai-ml"
   }
 }
