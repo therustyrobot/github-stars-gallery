@@ -6944,12 +6944,47 @@
     "subcategory": "Claude Code & Skills",
     "slug": "ai-ml"
   },
-  "OpenGhostAgent/OpenGhost": {
+  "ilyssa-software/jarvis": {
     "category": "AI & ML",
     "subcategory": "Generalist Agents",
     "slug": "ai-ml"
   },
-  "ilyssa-software/jarvis": {
+  "BruceDevices/firmware": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "GhostTownCowboy/Genesis": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "wezterm/picocalc-wezterm": {
+    "category": "Dev Tools & CLI",
+    "subcategory": "Terminal & Shell",
+    "slug": "dev-tools-cli"
+  },
+  "jblanked/Picoware": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "SacredSpud/PicoCalcGames": {
+    "category": "Media & Entertainment",
+    "subcategory": "Media & Entertainment",
+    "slug": "media-entertainment"
+  },
+  "HoneyBadgerUniverseLLC/Satchel_OS": {
+    "category": "ESP32 & Hardware",
+    "subcategory": "ESP32 & Hardware",
+    "slug": "esp32-hardware"
+  },
+  "flectar/mail": {
+    "category": "DevOps & Infra",
+    "subcategory": "DevOps & Infra",
+    "slug": "devops-infra"
+  },
+  "ANDRETRIPOL/OpenGhost": {
     "category": "AI & ML",
     "subcategory": "Generalist Agents",
     "slug": "ai-ml"
