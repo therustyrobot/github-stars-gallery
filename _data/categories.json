@@ -6988,5 +6988,15 @@
     "category": "AI & ML",
     "subcategory": "Generalist Agents",
     "slug": "ai-ml"
+  },
+  "OpenStrap/edge": {
+    "category": "Mobile & Desktop",
+    "subcategory": "Mobile & Desktop",
+    "slug": "mobile-desktop"
+  },
+  "alexistb2904/DashHub": {
+    "category": "Self-Hosting & Homelab",
+    "subcategory": "Dashboards & Homepages",
+    "slug": "self-hosting-homelab"
   }
 }
